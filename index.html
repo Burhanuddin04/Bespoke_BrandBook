@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bespoke by Ludorium — Brand Book</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --hot-pink: #E8386B;
+    --soft-purple: #8B7EC8;
+    --teal: #2BBFA0;
+    --amber: #F5A623;
+    --light-pink: #F2A0BB;
+    --cream: #FAF7F2;
+    --deep: #1A1218;
+    --muted: #6B5B6E;
+    --border: rgba(232,56,107,0.15);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--deep);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── COVER ── */
+  .cover {
+    min-height: 100vh;
+    background: var(--deep);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 4rem 2rem;
+  }
+
+  .cover-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 60% 50% at 80% 20%, rgba(232,56,107,0.18) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 60% at 10% 80%, rgba(43,191,160,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 40% 40% at 50% 50%, rgba(139,126,200,0.08) 0%, transparent 70%);
+  }
+
+  .cover-puzzle-row {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 120px;
+    opacity: 0.06;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 4px;
+    overflow: hidden;
+  }
+
+  .cover-tag {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 2rem;
+  }
+
+  .cover-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(16px, 3vw, 22px);
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.1em;
+    margin-bottom: 0.4rem;
+  }
+
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(62px, 12vw, 110px);
+    font-weight: 900;
+    line-height: 0.9;
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+
+  .cover-title span {
+    color: var(--hot-pink);
+    font-style: italic;
+  }
+
+  .cover-subtitle {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.05em;
+    margin-bottom: 3rem;
+  }
+
+  .cover-pill {
+    display: inline-block;
+    border: 1px solid rgba(232,56,107,0.4);
+    color: rgba(255,255,255,0.6);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 8px 22px;
+    border-radius: 100px;
+  }
+
+  /* ── SECTIONS ── */
+  .section {
+    padding: 7rem 6vw;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-full {
+    padding: 7rem 6vw;
+  }
+
+  .section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--hot-pink);
+    margin-bottom: 1rem;
+  }
+
+  .section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--deep);
+    margin-bottom: 1.5rem;
+  }
+
+  .section-heading em {
+    color: var(--hot-pink);
+    font-style: italic;
+  }
+
+  .lead {
+    font-size: 17px;
+    font-weight: 300;
+    color: var(--muted);
+    max-width: 640px;
+    line-height: 1.8;
+  }
+
+  .divider {
+    width: 48px;
+    height: 3px;
+    background: var(--hot-pink);
+    margin: 2rem 0;
+    border-radius: 2px;
+  }
+
+  /* ── BRAND ESSENCE ── */
+  .essence-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2px;
+    margin-top: 3rem;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .essence-card {
+    background: var(--deep);
+    color: white;
+    padding: 2.5rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .essence-card::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0.06;
+  }
+
+  .essence-card:nth-child(2) { background: var(--hot-pink); }
+  .essence-card:nth-child(3) { background: #2B2030; }
+  .essence-card:nth-child(4) { background: var(--teal); }
+
+  .essence-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    opacity: 0.15;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .essence-kw {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+  }
+
+  .essence-desc {
+    font-size: 13.5px;
+    font-weight: 300;
+    opacity: 0.8;
+    line-height: 1.7;
+  }
+
+  /* ── COLOR PALETTE ── */
+  .palette-section {
+    background: var(--deep);
+    color: white;
+  }
+
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .swatch {
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .swatch-color {
+    height: 100px;
+  }
+
+  .swatch-info {
+    padding: 0.9rem 0;
+  }
+
+  .swatch-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 3px;
+  }
+
+  .swatch-hex {
+    font-size: 11px;
+    font-family: 'DM Sans', sans-serif;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.05em;
+  }
+
+  .swatch-role {
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+    margin-top: 3px;
+  }
+
+  .color-rule-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+  }
+
+  /* ── TYPOGRAPHY ── */
+  .type-showcase {
+    margin-top: 3rem;
+    display: grid;
+    gap: 3rem;
+  }
+
+  .type-block {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    align-items: start;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .type-block:last-child { border-bottom: none; }
+
+  .type-meta { }
+
+  .type-role {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--hot-pink);
+    margin-bottom: 0.5rem;
+  }
+
+  .type-family {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .type-usage {
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 0.5rem;
+    line-height: 1.6;
+  }
+
+  .type-display-1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(44px, 7vw, 72px);
+    font-weight: 900;
+    line-height: 1;
+    color: var(--deep);
+    letter-spacing: -0.02em;
+  }
+
+  .type-display-2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 4vw, 36px);
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.2;
+    color: var(--deep);
+  }
+
+  .type-display-3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.8;
+    color: var(--muted);
+    max-width: 480px;
+  }
+
+  .type-display-4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--hot-pink);
+  }
+
+  /* ── LOGO RULES ── */
+  .logo-rules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .logo-rule-card {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .logo-rule-preview {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+  }
+
+  .logo-rule-label {
+    padding: 1.2rem 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--deep);
+  }
+
+  .logo-rule-label span {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+
+  /* ── VOICE & TONE ── */
+  .voice-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  .voice-col h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 1.2rem;
+  }
+
+  .voice-tag {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 4px 3px;
+  }
+
+  .tag-yes { background: rgba(43,191,160,0.12); color: var(--teal); }
+  .tag-no  { background: rgba(232,56,107,0.1); color: var(--hot-pink); text-decoration: line-through; }
+
+  .caption-formula {
+    background: var(--deep);
+    color: white;
+    border-radius: 16px;
+    padding: 2.5rem;
+    margin-top: 3rem;
+  }
+
+  .caption-step {
+    display: flex;
+    gap: 1.2rem;
+    align-items: flex-start;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .caption-step:last-child { border-bottom: none; }
+
+  .step-dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--hot-pink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .step-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--hot-pink);
+    margin-bottom: 3px;
+  }
+
+  .step-example {
+    font-size: 14px;
+    font-style: italic;
+    color: rgba(255,255,255,0.6);
+  }
+
+  /* ── PILLARS ── */
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .pillar-card {
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pillar-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 1;
+    opacity: 0.08;
+    position: absolute;
+    top: 0; right: 12px;
+  }
+
+  .pillar-icon {
+    font-size: 28px;
+    margin-bottom: 1rem;
+  }
+
+  .pillar-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+  }
+
+  .pillar-desc {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.7;
+    opacity: 0.75;
+  }
+
+  .p1 { background: #F5EDF8; color: #5B2D7E; }
+  .p2 { background: #FEF0F4; color: #A01A40; }
+  .p3 { background: #E6F9F5; color: #0A5E48; }
+  .p4 { background: #FFF7E6; color: #7A4800; }
+  .p5 { background: #EDF2FF; color: #1A3A8F; }
+
+  /* ── DO / DON'T VISUAL ── */
+  .do-dont {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .do-card {
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1.5px solid rgba(43,191,160,0.3);
+    background: rgba(43,191,160,0.04);
+  }
+
+  .dont-card {
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1.5px solid rgba(232,56,107,0.2);
+    background: rgba(232,56,107,0.03);
+  }
+
+  .do-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 0.8rem;
+  }
+
+  .dont-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--hot-pink);
+    margin-bottom: 0.8rem;
+  }
+
+  .do-card li, .dont-card li {
+    font-size: 13.5px;
+    line-height: 1.7;
+    padding: 4px 0;
+    padding-left: 1.2rem;
+    position: relative;
+    color: var(--deep);
+    list-style: none;
+  }
+
+  .do-card li::before { content: '→'; position: absolute; left: 0; color: var(--teal); font-size: 12px; }
+  .dont-card li::before { content: '✕'; position: absolute; left: 0; color: var(--hot-pink); font-size: 11px; font-weight: 700; }
+
+  /* ── MARKET STRATEGY STRIP ── */
+  .market-strip {
+    background: var(--hot-pink);
+    color: white;
+    padding: 5rem 6vw;
+  }
+
+  .market-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  .stat-block { }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+
+  .stat-label {
+    font-size: 13px;
+    opacity: 0.8;
+    font-weight: 300;
+    line-height: 1.5;
+  }
+
+  /* ── BACK COVER ── */
+  .back-cover {
+    background: var(--deep);
+    color: white;
+    padding: 6rem 6vw;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .back-tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.3;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    color: rgba(255,255,255,0.9);
+  }
+
+  .back-tagline strong { color: var(--hot-pink); font-style: normal; font-weight: 700; }
+
+  .back-meta {
+    font-size: 12px;
+    color: rgba(255,255,255,0.25);
+    letter-spacing: 0.1em;
+  }
+
+  /* ── NAV ── */
+  .toc {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 0 6vw;
+    display: flex;
+    gap: 2rem;
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .toc::-webkit-scrollbar { display: none; }
+
+  .toc-item {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 1.1rem 0;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+  }
+
+  .toc-item:hover { color: var(--hot-pink); border-bottom-color: var(--hot-pink); }
+
+  @media (max-width: 640px) {
+    .type-block { grid-template-columns: 1fr; }
+    .voice-grid { grid-template-columns: 1fr; }
+    .do-dont { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="cover" id="cover">
+  <div class="cover-bg"></div>
+  <p class="cover-tag">Brand Identity System</p>
+  <p class="cover-brand">Ludorium.</p>
+  <h1 class="cover-title">B<span>ES</span>POKE</h1>
+  <p class="cover-subtitle">Brand Book · 2026 Edition</p>
+  <div class="cover-pill">UAE &amp; India · Premium Game Experiences</div>
+</section>
+
+<!-- NAV -->
+<nav class="toc">
+  <a class="toc-item" href="#essence">Brand Essence</a>
+  <a class="toc-item" href="#colors">Color System</a>
+  <a class="toc-item" href="#typography">Typography</a>
+  <a class="toc-item" href="#logo">Logo Rules</a>
+  <a class="toc-item" href="#voice">Voice &amp; Tone</a>
+  <a class="toc-item" href="#pillars">Content Pillars</a>
+  <a class="toc-item" href="#visual">Visual Do's &amp; Don'ts</a>
+</nav>
+
+<!-- BRAND ESSENCE -->
+<section id="essence">
+  <div class="section">
+    <p class="section-label">01 · Brand Essence</p>
+    <h2 class="section-heading">Not just a game.<br><em>An experience designed for you.</em></h2>
+    <div class="divider"></div>
+    <p class="lead">Bespoke by Ludorium creates custom and signature game experiences for every kind of gathering — from intimate kitty parties to large-scale corporate events. The brand lives at the intersection of play and premium, warmth and expertise.</p>
+
+    <div class="essence-grid">
+      <div class="essence-card">
+        <div class="essence-num">01</div>
+        <div class="essence-kw">Playful Premium</div>
+        <div class="essence-desc">Bespoke is not a toy brand. It is a premium experience brand that happens to use play as its medium. Every touchpoint should feel elevated and warm simultaneously.</div>
+      </div>
+      <div class="essence-card">
+        <div class="essence-num">02</div>
+        <div class="essence-kw">Bespoke by Design</div>
+        <div class="essence-desc">The name says it all. Nothing is off-the-shelf. Every game, every event, every interaction is tailored — this must come through in all brand expression.</div>
+      </div>
+      <div class="essence-card">
+        <div class="essence-num">03</div>
+        <div class="essence-kw">Knowledgeable Friend</div>
+        <div class="essence-desc">The brand voice is warm and expert — like a knowledgeable friend planning your event. Never corporate-cold. Never overly casual. Always the most trusted person in the room.</div>
+      </div>
+      <div class="essence-card">
+        <div class="essence-num">04</div>
+        <div class="essence-kw">Moments, Not Products</div>
+        <div class="essence-desc">Bespoke sells memories. The real product is laughter at a wedding, connection at a reunion, delight at a kids' party. Lead with moments, not features.</div>
+      </div>
+    </div>
+
+    <div style="margin-top:4rem; padding: 2.5rem; background: white; border-radius: 20px; border: 1px solid var(--border);">
+      <p class="section-label" style="margin-bottom:0.8rem;">Brand Positioning Statement</p>
+      <p style="font-family:'Playfair Display',serif; font-size:clamp(18px,3vw,26px); line-height:1.5; color:var(--deep); font-style:italic; font-weight:400;">"For anyone who believes a gathering deserves more than just food and music — Bespoke by Ludorium crafts immersive, custom game experiences that transform any occasion into a memory worth keeping."</p>
+    </div>
+  </div>
+</section>
+
+<!-- COLOR SYSTEM -->
+<section id="colors" class="section-full palette-section">
+  <div style="max-width:1200px; margin:0 auto; padding: 0 6vw;">
+    <p class="section-label" style="color: var(--teal);">02 · Color System</p>
+    <h2 class="section-heading" style="color:white;">Colors that <em style="color:var(--hot-pink);">feel like a party</em><br>but look like a brand.</h2>
+    <div class="divider" style="background:var(--teal);"></div>
+    <p class="lead" style="color:rgba(255,255,255,0.5);">Derived from the Bespoke logo — the puzzle piece palette brings energy, joy, and cohesion together. Always use on clean cream or deep backgrounds.</p>
+
+    <div class="palette-grid">
+      <div class="swatch">
+        <div class="swatch-color" style="background:#E8386B;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Bespoke Pink</div>
+          <div class="swatch-hex">#E8386B</div>
+          <div class="swatch-role">Primary · CTAs · Logo</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#8B7EC8;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Puzzle Lavender</div>
+          <div class="swatch-hex">#8B7EC8</div>
+          <div class="swatch-role">Accent · Highlights</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#2BBFA0;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Game Teal</div>
+          <div class="swatch-hex">#2BBFA0</div>
+          <div class="swatch-role">Accent · Success · Energy</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#F5A623;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Joy Amber</div>
+          <div class="swatch-hex">#F5A623</div>
+          <div class="swatch-role">Warmth · Occasions</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#F2A0BB;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Soft Petal</div>
+          <div class="swatch-hex">#F2A0BB</div>
+          <div class="swatch-role">Light · Feminine · Social</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#FAF7F2;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Warm Cream</div>
+          <div class="swatch-hex">#FAF7F2</div>
+          <div class="swatch-role">Background · Canvas</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#1A1218;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Deep Plum</div>
+          <div class="swatch-hex">#1A1218</div>
+          <div class="swatch-role">Text · Dark BG</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="color-rule-card" style="margin-top:2.5rem; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem;">
+      <div>
+        <p style="font-size:11px; letter-spacing:0.15em; text-transform:uppercase; color:var(--teal); margin-bottom:0.5rem; font-weight:600;">Primary Pairing</p>
+        <p style="font-size:13px; color:rgba(255,255,255,0.7); line-height:1.7;">Bespoke Pink on Deep Plum or Warm Cream. Never pink on pink or pink on amber.</p>
+      </div>
+      <div>
+        <p style="font-size:11px; letter-spacing:0.15em; text-transform:uppercase; color:var(--teal); margin-bottom:0.5rem; font-weight:600;">Content Palette</p>
+        <p style="font-size:13px; color:rgba(255,255,255,0.7); line-height:1.7;">Use puzzle piece colors for individual content categories. Each occasion type can own a color.</p>
+      </div>
+      <div>
+        <p style="font-size:11px; letter-spacing:0.15em; text-transform:uppercase; color:var(--teal); margin-bottom:0.5rem; font-weight:600;">Gold / White</p>
+        <p style="font-size:13px; color:rgba(255,255,255,0.7); line-height:1.7;">Gold and Forest Green are permitted supporting tones for premium or seasonal campaigns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPOGRAPHY -->
+<section id="typography">
+  <div class="section">
+    <p class="section-label">03 · Typography</p>
+    <h2 class="section-heading">Type that sets <em>the mood</em><br>before a word is read.</h2>
+    <div class="divider"></div>
+    <p class="lead">The logo's serif-meets-bold personality informs the type system. Display type is editorial and dramatic. Body type is clean and approachable. Together they signal premium without being cold.</p>
+
+    <div class="type-showcase">
+
+      <div class="type-block">
+        <div class="type-meta">
+          <p class="type-role">Display · Headlines</p>
+          <p class="type-family">Playfair Display</p>
+          <p class="type-usage">Campaign headlines, post titles, brand moments. Use at 900 weight for maximum impact. Italic adds warmth and personality.</p>
+        </div>
+        <div>
+          <p class="type-display-1">Your next<br><span style="color:var(--hot-pink);font-style:italic;">gathering</span><br>just got better.</p>
+        </div>
+      </div>
+
+      <div class="type-block">
+        <div class="type-meta">
+          <p class="type-role">Editorial · Pull Quotes</p>
+          <p class="type-family">Playfair Display Italic</p>
+          <p class="type-usage">Testimonials, brand quotes, occasion descriptions. Lighter weight, more poetic register.</p>
+        </div>
+        <div>
+          <p class="type-display-2">"Every game, designed<br>around your moment."</p>
+        </div>
+      </div>
+
+      <div class="type-block">
+        <div class="type-meta">
+          <p class="type-role">Body · Captions · Copy</p>
+          <p class="type-family">DM Sans</p>
+          <p class="type-usage">All descriptive copy, captions, bio text, and UI labels. Always light weight (300) for body. Medium (500) for CTA buttons and key info.</p>
+        </div>
+        <div>
+          <p class="type-display-3">We design games that fit your gathering perfectly — from intimate kitty parties to 200-person corporate nights. Custom, curated, and completely Bespoke.</p>
+        </div>
+      </div>
+
+      <div class="type-block">
+        <div class="type-meta">
+          <p class="type-role">Labels · Tags · Meta</p>
+          <p class="type-family">DM Sans · 600 · Tracked</p>
+          <p class="type-usage">Section labels, category tags, call-to-action chips. Always uppercase, always letter-spaced. Use Bespoke Pink.</p>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:1rem; padding-top:0.5rem;">
+          <p class="type-display-4">Book Your Experience</p>
+          <p class="type-display-4" style="color:var(--teal);">Weddings · Corporates · Schools</p>
+          <p class="type-display-4" style="color:var(--muted);">Dubai · Sharjah · India Coming Soon</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:3rem; background: var(--deep); border-radius:16px; padding:2rem 2.5rem; display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1.5rem;">
+      <div>
+        <p style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--hot-pink);margin-bottom:0.5rem;font-weight:600;">Hierarchy Rule</p>
+        <p style="font-size:13px;color:rgba(255,255,255,0.6);line-height:1.7;">Max 2 typefaces per piece. Playfair for drama, DM Sans for clarity. Never mix three families.</p>
+      </div>
+      <div>
+        <p style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--hot-pink);margin-bottom:0.5rem;font-weight:600;">Minimal Text</p>
+        <p style="font-size:13px;color:rgba(255,255,255,0.6);line-height:1.7;">One headline + one subline per creative. White or deep text on light/dark backgrounds only.</p>
+      </div>
+      <div>
+        <p style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--hot-pink);margin-bottom:0.5rem;font-weight:600;">Substitute Fonts</p>
+        <p style="font-size:13px;color:rgba(255,255,255,0.6);line-height:1.7;">If unavailable: Georgia for display, Helvetica Neue for body. Never use Calibri, Arial, or Comic Sans.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGO RULES -->
+<section id="logo" style="background:white;">
+  <div class="section">
+    <p class="section-label">04 · Logo Usage</p>
+    <h2 class="section-heading">The mark that makes <em>the first impression.</em></h2>
+    <div class="divider"></div>
+    <p class="lead">The Bespoke logo pairs the elegant serif "Ludorium." wordmark with a bold display "BESPOKE" set in hot pink — anchored by a row of coloured puzzle pieces representing bespoke variety. A controller-and-globe icon signals the brand's playful global reach.</p>
+
+    <div class="logo-rules-grid">
+
+      <div class="logo-rule-card">
+        <div class="logo-rule-preview" style="background:#1A1218;">
+          <div style="text-align:center;">
+            <p style="font-family:'Cormorant Garamond',serif;font-size:16px;color:rgba(255,255,255,0.7);letter-spacing:0.08em;">Ludorium.</p>
+            <p style="font-family:'Playfair Display',serif;font-size:42px;font-weight:900;color:#E8386B;line-height:1;">BESPOKE</p>
+          </div>
+        </div>
+        <div class="logo-rule-label">✅ On Dark
+          <span>Preferred usage — white/dark backgrounds make the pink logo pop with maximum contrast.</span>
+        </div>
+      </div>
+
+      <div class="logo-rule-card">
+        <div class="logo-rule-preview" style="background:#FAF7F2;">
+          <div style="text-align:center;">
+            <p style="font-family:'Cormorant Garamond',serif;font-size:16px;color:#6B5B6E;letter-spacing:0.08em;">Ludorium.</p>
+            <p style="font-family:'Playfair Display',serif;font-size:42px;font-weight:900;color:#E8386B;line-height:1;">BESPOKE</p>
+          </div>
+        </div>
+        <div class="logo-rule-label">✅ On Cream
+          <span>Warm cream canvas allows the logo to breathe. Used for editorial and premium content.</span>
+        </div>
+      </div>
+
+      <div class="logo-rule-card">
+        <div class="logo-rule-preview" style="background:#E8386B;">
+          <div style="text-align:center;">
+            <p style="font-family:'Cormorant Garamond',serif;font-size:16px;color:rgba(255,255,255,0.8);letter-spacing:0.08em;">Ludorium.</p>
+            <p style="font-family:'Playfair Display',serif;font-size:42px;font-weight:900;color:#fff;line-height:1;">BESPOKE</p>
+          </div>
+        </div>
+        <div class="logo-rule-label">✅ Reversed on Brand Pink
+          <span>All-white version for use on Bespoke Pink backgrounds only.</span>
+        </div>
+      </div>
+
+      <div class="logo-rule-card">
+        <div class="logo-rule-preview" style="background: repeating-linear-gradient(45deg,#f0f0f0 0,#f0f0f0 10px,#fff 10px,#fff 20px); position:relative;">
+          <div style="text-align:center; opacity:0.3; filter:blur(1px);">
+            <p style="font-family:'Cormorant Garamond',serif;font-size:16px;letter-spacing:0.08em;">Ludorium.</p>
+            <p style="font-family:'Playfair Display',serif;font-size:42px;font-weight:900;color:#E8386B;line-height:1;">BESPOKE</p>
+          </div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:40px;color:var(--hot-pink);">✕</span>
+          </div>
+        </div>
+        <div class="logo-rule-label">❌ On Busy Backgrounds
+          <span>Never place the logo on photos, patterns, or low-contrast surfaces.</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:2.5rem; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.2rem;">
+      <div style="padding:1.5rem; background:var(--cream); border-radius:12px; border:1px solid var(--border);">
+        <p style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--hot-pink);margin-bottom:0.5rem;font-weight:600;">Profile Photo Rule</p>
+        <p style="font-size:13.5px;color:var(--muted);line-height:1.7;">Use the icon/wordmark crop — not the full horizontal logo — for Instagram profile pictures. The full mark reads as tiny at 110px diameter.</p>
+      </div>
+      <div style="padding:1.5rem; background:var(--cream); border-radius:12px; border:1px solid var(--border);">
+        <p style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--hot-pink);margin-bottom:0.5rem;font-weight:600;">Clear Space</p>
+        <p style="font-size:13.5px;color:var(--muted);line-height:1.7;">Always maintain a minimum clear space equal to the height of the "L" in Ludorium on all sides of the logo.</p>
+      </div>
+      <div style="padding:1.5rem; background:var(--cream); border-radius:12px; border:1px solid var(--border);">
+        <p style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--hot-pink);margin-bottom:0.5rem;font-weight:600;">Minimum Size</p>
+        <p style="font-size:13.5px;color:var(--muted);line-height:1.7;">Never reproduce the full logo smaller than 180px wide in digital contexts or 40mm in print.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICE & TONE -->
+<section id="voice">
+  <div class="section">
+    <p class="section-label">05 · Voice &amp; Tone</p>
+    <h2 class="section-heading">Sound like a <em>friend,</em><br>not a flyer.</h2>
+    <div class="divider"></div>
+    <p class="lead">The Bespoke voice is warm, playful, and quietly expert. It is the voice of someone who genuinely loves games and genuinely wants your event to be unforgettable.</p>
+
+    <div class="voice-grid">
+      <div class="voice-col">
+        <h3 style="color:var(--teal);">✓ We Sound Like</h3>
+        <div>
+          <span class="voice-tag tag-yes">Warm &amp; inviting</span>
+          <span class="voice-tag tag-yes">Playfully confident</span>
+          <span class="voice-tag tag-yes">Knowledgeable</span>
+          <span class="voice-tag tag-yes">Scene-setting</span>
+          <span class="voice-tag tag-yes">Story-first</span>
+          <span class="voice-tag tag-yes">Occasion-aware</span>
+          <span class="voice-tag tag-yes">Premium but personal</span>
+        </div>
+      </div>
+      <div class="voice-col">
+        <h3 style="color:var(--hot-pink);">✕ We Never Sound Like</h3>
+        <div>
+          <span class="voice-tag tag-no">Corporate &amp; stiff</span>
+          <span class="voice-tag tag-no">Over-salesy</span>
+          <span class="voice-tag tag-no">Generic party talk</span>
+          <span class="voice-tag tag-no">Overly casual/slang</span>
+          <span class="voice-tag tag-no">Desperate urgency</span>
+          <span class="voice-tag tag-no">Formal event brochure</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:2.5rem; display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;">
+      <div style="padding:1.5rem; border-left:3px solid var(--teal); background:rgba(43,191,160,0.04); border-radius:0 12px 12px 0;">
+        <p style="font-size:10px; color:var(--teal); font-weight:600; letter-spacing:0.15em; text-transform:uppercase; margin-bottom:0.8rem;">✓ Say this</p>
+        <p style="font-family:'Playfair Display',serif; font-style:italic; font-size:16px; line-height:1.6; color:var(--deep);">"Your next kitty party just got an upgrade. DM us BOOK to get started."</p>
+      </div>
+      <div style="padding:1.5rem; border-left:3px solid var(--hot-pink); background:rgba(232,56,107,0.04); border-radius:0 12px 12px 0;">
+        <p style="font-size:10px; color:var(--hot-pink); font-weight:600; letter-spacing:0.15em; text-transform:uppercase; margin-bottom:0.8rem;">✕ Not this</p>
+        <p style="font-family:'Playfair Display',serif; font-style:italic; font-size:16px; line-height:1.6; color:var(--muted); text-decoration:line-through;">"We offer premium customized gaming solutions for all event verticals. Contact us today!"</p>
+      </div>
+    </div>
+
+    <div class="caption-formula">
+      <p style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--teal);margin-bottom:1.5rem;font-weight:600;">Caption Structure Formula</p>
+      <div class="caption-step">
+        <div class="step-dot">1</div>
+        <div>
+          <p class="step-label">Hook</p>
+          <p style="font-size:14px;color:rgba(255,255,255,0.8);">Stop the scroll in one line.</p>
+          <p class="step-example">"Picture this: 30 guests, one game, zero awkward silences."</p>
+        </div>
+      </div>
+      <div class="caption-step">
+        <div class="step-dot">2</div>
+        <div>
+          <p class="step-label">Body (2–3 lines)</p>
+          <p style="font-size:14px;color:rgba(255,255,255,0.8);">What it is, why it matters, paint the scene.</p>
+          <p class="step-example">"Our Trivia Night experience is custom-built for your crowd — themes, questions, and energy that match your gathering exactly."</p>
+        </div>
+      </div>
+      <div class="caption-step">
+        <div class="step-dot">3</div>
+        <div>
+          <p class="step-label">CTA</p>
+          <p style="font-size:14px;color:rgba(255,255,255,0.8);">One clear next action — always.</p>
+          <p class="step-example">"DM us BOOK to get started ↗ or Save this for your next gathering."</p>
+        </div>
+      </div>
+      <div class="caption-step">
+        <div class="step-dot">#</div>
+        <div>
+          <p class="step-label">Hashtags</p>
+          <p style="font-size:14px;color:rgba(255,255,255,0.8);">25–33 tags in first comment. Use all 3 sets: Niche + Event-type + Discovery.</p>
+          <p class="step-example">#bespokeevents #customgames #dubaiparty #uaeevents ...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENT PILLARS -->
+<section id="pillars" style="background:#FDFAF8;">
+  <div class="section">
+    <p class="section-label">06 · Content Pillars</p>
+    <h2 class="section-heading">Every post earns its <em>place.</em></h2>
+    <div class="divider"></div>
+    <p class="lead">All Bespoke content lives within five clear pillars. Before creating anything, ask: which pillar does this serve? What does the audience feel or do after seeing it?</p>
+
+    <div class="pillars-grid">
+      <div class="pillar-card p1">
+        <div class="pillar-num">01</div>
+        <div class="pillar-icon">🎲</div>
+        <div class="pillar-title">Game Spotlight</div>
+        <div class="pillar-desc">One game per post. What it is, how it works, what occasion it fits. Builds catalogue awareness.</div>
+      </div>
+      <div class="pillar-card p2">
+        <div class="pillar-num">02</div>
+        <div class="pillar-icon">🎉</div>
+        <div class="pillar-title">Event Occasions</div>
+        <div class="pillar-desc">Target-specific content by event type. Triggers direct purchase intent for upcoming gatherings.</div>
+      </div>
+      <div class="pillar-card p3">
+        <div class="pillar-num">03</div>
+        <div class="pillar-icon">✨</div>
+        <div class="pillar-title">Bespoke Process</div>
+        <div class="pillar-desc">Discovery call to delivery. Reduces friction, builds trust with new audiences who wonder "how does this work?"</div>
+      </div>
+      <div class="pillar-card p4">
+        <div class="pillar-num">04</div>
+        <div class="pillar-icon">🌍</div>
+        <div class="pillar-title">Community &amp; Vibes</div>
+        <div class="pillar-desc">Fun polls, celebrations, festive content. Drives saves, shares, and comments — feeding the algorithm.</div>
+      </div>
+      <div class="pillar-card p5">
+        <div class="pillar-num">05</div>
+        <div class="pillar-icon">💡</div>
+        <div class="pillar-title">Tips &amp; Education</div>
+        <div class="pillar-desc">"5 games for 20+ guests." Positions Bespoke as the expert. Strong save driver — signals long-term value.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISUAL DO'S AND DON'TS -->
+<section id="visual">
+  <div class="section">
+    <p class="section-label">07 · Visual Identity</p>
+    <h2 class="section-heading">What Bespoke <em>looks like</em><br>in the wild.</h2>
+    <div class="divider"></div>
+    <p class="lead">Bespoke's visual identity is clean, premium, and colourful — never cluttered. The puzzle-piece colour system provides warmth; restraint in layout and typography provides the premium quality.</p>
+
+    <div style="margin-top:2.5rem; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem; margin-bottom:2rem;">
+      <div style="padding:2rem; background:white; border-radius:16px; border:1px solid var(--border); text-align:center;">
+        <div style="width:64px;height:64px;border-radius:50%;background:var(--cream);margin:0 auto 1rem; display:flex;align-items:center;justify-content:center;">
+          <div style="display:flex;gap:4px;">
+            <div style="width:14px;height:14px;border-radius:3px;background:#8B7EC8;"></div>
+            <div style="width:14px;height:14px;border-radius:3px;background:#2BBFA0;"></div>
+            <div style="width:14px;height:14px;border-radius:3px;background:#E8386B;"></div>
+          </div>
+        </div>
+        <p style="font-size:13px;font-weight:600;margin-bottom:0.4rem;">Puzzle Palette</p>
+        <p style="font-size:12px;color:var(--muted);">Use the 5 logo colours intentionally — each can anchor an event type or content category.</p>
+      </div>
+      <div style="padding:2rem; background:white; border-radius:16px; border:1px solid var(--border); text-align:center;">
+        <div style="width:64px;height:64px;border-radius:50%;background:var(--cream);margin:0 auto 1rem; display:flex;align-items:center;justify-content:center; font-family:'Playfair Display',serif;font-size:22px;color:var(--hot-pink);">Aa</div>
+        <p style="font-size:13px;font-weight:600;margin-bottom:0.4rem;">One Headline Rule</p>
+        <p style="font-size:12px;color:var(--muted);">One headline, one subline per creative. Maximum information in minimum text.</p>
+      </div>
+      <div style="padding:2rem; background:white; border-radius:16px; border:1px solid var(--border); text-align:center;">
+        <div style="width:64px;height:64px;border-radius:50%;background:var(--cream);margin:0 auto 1rem; display:flex;align-items:center;justify-content:center;font-size:26px;">▶</div>
+        <p style="font-size:13px;font-weight:600;margin-bottom:0.4rem;">Motion First</p>
+        <p style="font-size:12px;color:var(--muted);">Animated > static wherever possible. Even a subtle card flip or text entrance elevates perceived value.</p>
+      </div>
+      <div style="padding:2rem; background:white; border-radius:16px; border:1px solid var(--border); text-align:center;">
+        <div style="width:64px;height:64px;border-radius:50%;background:var(--cream);margin:0 auto 1rem; display:flex;align-items:center;justify-content:center;font-size:24px;">🎙</div>
+        <p style="font-size:13px;font-weight:600;margin-bottom:0.4rem;">Voice-Over Audio</p>
+        <p style="font-size:12px;color:var(--muted);">Narrated reels sound premium with no face required. No string instruments. Percussive or ambient only.</p>
+      </div>
+    </div>
+
+    <div class="do-dont">
+      <div class="do-card">
+        <p class="do-label">Visual Do's</p>
+        <ul>
+          <li>Use cream or deep plum as the primary background canvas</li>
+          <li>Animate game boards, cards, and props in Canva or CapCut</li>
+          <li>Photograph props on cream/wood backdrop for consistent aesthetics</li>
+          <li>Keep the grid cohesive — plan a recurring visual theme across posts</li>
+          <li>Use Story Highlights with branded covers as a permanent storefront</li>
+          <li>Maintain generous white space in all creatives</li>
+        </ul>
+      </div>
+      <div class="dont-card">
+        <p class="dont-label">Visual Don'ts</p>
+        <ul>
+          <li>Don't use busy photo backgrounds behind the logo</li>
+          <li>Don't use more than 3 colours in a single creative</li>
+          <li>Don't post low-resolution or unplanned grid images</li>
+          <li>Don't use string instrument audio in Reels</li>
+          <li>Don't overcrowd creatives with text or emojis</li>
+          <li>Don't mix more than two type families on one slide</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MARKET STRIP -->
+<section class="market-strip">
+  <p class="section-label" style="color:rgba(255,255,255,0.6);">08 · Market Position</p>
+  <h2 class="section-heading" style="color:white; max-width:600px;">Where Bespoke <em>plays</em> — and wins.</h2>
+  <div class="divider" style="background:rgba(255,255,255,0.4);"></div>
+  <div class="market-stats">
+    <div class="stat-block">
+      <div class="stat-num">UAE</div>
+      <div class="stat-label">Primary market · Dubai &amp; Sharjah · Age 25–45 · Event planners, families, corporate teams</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-num">India</div>
+      <div class="stat-label">Emerging market · NRI diaspora first · Age 25–40 · Indian community in UAE, then domestic</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-num">60</div>
+      <div class="stat-label">Day sprint · May–June 2026 · Organic foundation then paid amplification from Week 1 of June</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-num">5+</div>
+      <div class="stat-label">Qualified DM leads per month as early KPI · 15%+ follower growth · 500+ profile visits/week</div>
+    </div>
+  </div>
+</section>
+
+<!-- BACK COVER -->
+<section class="back-cover">
+  <div style="max-width:800px; margin:0 auto;">
+    <p style="font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:var(--teal);margin-bottom:2rem;font-weight:600;">Brand Book · Bespoke by Ludorium · 2026</p>
+    <p class="back-tagline">"Every gathering deserves a game designed for<br><strong>that exact moment.</strong>"</p>
+    <div style="width:40px;height:2px;background:var(--hot-pink);margin:2rem auto;"></div>
+    <p class="back-meta">Prepared by Grow Bharat Technologies · For Bespoke by Ludorium · May 2026<br>Confidential · Not for external distribution</p>
+  </div>
+</section>
+
+</body>
+</html>
